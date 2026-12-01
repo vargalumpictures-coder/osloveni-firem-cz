@@ -1,0 +1,10 @@
+{
+  "name": "osloveni-firem-cz",
+  "version": "0.1.0",
+  "description": "Legální oslovování firem v České republice: telefonní scénář, evidence souhlasů a follow-up e-mail v souladu se zákonem 480/2004 Sb. a § 96 ZEK.",
+  "author": { "name": "Jouvy (SwapJob)", "url": "https://ai-swapjob.com" },
+  "homepage": "https://ai-swapjob.com",
+  "license": "MIT",
+  "keywords": ["sales", "outreach", "czech", "gdpr", "b2b", "telemarketing"],
+  "icon": ".claude-plugin/icon.png"
+}
