@@ -1,0 +1,14 @@
+{
+  "name": "jouvy-plugins",
+  "owner": {
+    "name": "Jouvy"
+  },
+  "plugins": [
+    {
+      "name": "osloveni-firem-cz",
+      "source": "./",
+      "description": "Legální oslovování firem v ČR (zákon 480/2004 Sb., § 96 ZEK)."
+    }
+  ],
+  "description": "Pluginy od Jouvyho (SwapJob) pro práci v Česku."
+}
