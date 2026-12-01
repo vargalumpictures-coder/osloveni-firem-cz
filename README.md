@@ -11,7 +11,7 @@ Stačí napsat třeba „pomoz mi oslovit firmy", „můžu firmě poslat nabíd
 ## Instalace
 
 ```
-/plugin marketplace add vargalumpictures/osloveni-firem-cz
+/plugin marketplace add vargalumpictures-coder/osloveni-firem-cz
 /plugin install osloveni-firem-cz@jouvy-plugins
 ```
 
